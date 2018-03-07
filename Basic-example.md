@@ -19,7 +19,7 @@ This basic render function has a simple Form component and a Field component and
 When the form is submitted, the `onSubmit` callback is invoked with all the data collected in the form, in addition to a callback used to reset the Form component.
 ```js
 (formData, imDone) => {
-  console.log(formData); / / { name: 'your input' }
+  console.log(formData); // { name: 'your input' }
   imDone();
 }
 ```
