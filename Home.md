@@ -1,7 +1,7 @@
 Subjects
 
 ## Form
-1. [validation](./validation.md)
+1. [validation](./Validation)
 2. [stores](./stores.md)
 3. initialState
 4. dependency
