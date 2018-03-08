@@ -11,7 +11,7 @@ Custom error texts can be passed to `<Field />` using the errorText prop. Additi
 
 ```jsx
 <Field
-  requried
+  required
   name="norwegianZipCode"
   validate="\d{4}"
   errorText="Norwegian zip codes need to be four digits"
